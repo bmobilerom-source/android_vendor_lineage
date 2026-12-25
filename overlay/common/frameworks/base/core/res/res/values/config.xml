@@ -186,4 +186,8 @@
     <string-array name="config_rawContactsEligibleDefaultAccountTypes" translatable="false">
         <item>com.google</item>
     </string-array>
+
+    <!-- System motion prediction for touch (60 Hz class: ~20 ms input+display delay). -->
+    <bool name="config_enableMotionPrediction">true</bool>
+    <integer name="config_motionPredictionOffsetNanos">20000000</integer>
 </resources>

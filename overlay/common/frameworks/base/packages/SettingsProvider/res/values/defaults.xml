@@ -63,7 +63,7 @@
     <!-- UX feedback defaults -->
     <bool name="def_sound_effects_enabled">true</bool>
     <bool name="def_haptic_feedback">true</bool>
-    <bool name="def_lockscreen_sounds_enabled">false</bool>
+    <integer name="def_lockscreen_sounds_enabled">0</integer>
 
     <!-- Screen timeout default (ms) -->
     <integer name="def_screen_off_timeout">30000</integer>
@@ -76,7 +76,7 @@
 
     <!-- Default hidden apps list (comma-separated package names) -->
     <!-- Default hidden apps list (comma-separated package names) -->
-    <string name="def_hide_applist" translatable="false">com.asdoi.quicktiles,com.truemlgpro.wifiinfo,com.fibelatti.photowidget,com.drnoob.datamonitor,dualwall,com.android.webview,com.bitmavrik.lumolight,org.breezyweather,com.android.documentsui,dev.sebaubuntu.athena,com.kin.athena,com.kaleedtc.privacium,com.shezik.drawanywhere,com.stario.launcher,image.toolbox,native.alpha,com.android.messaging,com.android.webview_shell,org.chromium.webview_shell,com.cylonid.nativealpha,com.demizo.daily_you,ru.tech.imageresizershrinker,com.sourajitk.ambient.ambient_music,com.sourajitk.ambient_music,com.micoyc.speakthat,com.google.android.gms,app.revanced.android.gms,com.reecedunn.espeak,at.bitfire.davdroid,org.lineage.audiofx,org.lineageos.audiofx,com.aurora.store,com.aurora.services,com.kieronquinn.app.taptap,chat.delta.lite,com.etrisad.zenith,de.nulide.findmydevice,org.diekaiju.duckassist,org.unifiedpush.distributor.sunup,helium314.localbackend,com.android.stk,org.microg.nlp.backend.apple,org.fitchfamily.android.dejavu,dev.pranav.reef,nethical.digipaws,com.android.axion.axionfx,com.explusalpha.Snes9xPlus,org.ppsspp.ppsspp,org.ppsspp.ppssppgold</string>
+    <string name="def_hide_applist" translatable="false">com.asdoi.quicktiles,com.truemlgpro.wifiinfo,com.fibelatti.photowidget,com.drnoob.datamonitor,dualwall,com.bitmavrik.lumolight,org.breezyweather,com.android.documentsui,dev.sebaubuntu.athena,com.kin.athena,com.kaleedtc.privacium,com.shezik.drawanywhere,com.stario.launcher,image.toolbox,native.alpha,com.android.messaging,com.cylonid.nativealpha,com.demizo.daily_you,ru.tech.imageresizershrinker,com.sourajitk.ambient.ambient_music,com.sourajitk.ambient_music,com.micoyc.speakthat,com.google.android.gms,app.revanced.android.gms,com.reecedunn.espeak,at.bitfire.davdroid,org.lineage.audiofx,org.lineageos.audiofx,com.aurora.store,com.aurora.services,com.kieronquinn.app.taptap,chat.delta.lite,com.etrisad.zenith,de.nulide.findmydevice,org.diekaiju.duckassist,org.unifiedpush.distributor.sunup,helium314.localbackend,com.android.stk,org.microg.nlp.backend.apple,org.fitchfamily.android.dejavu,dev.pranav.reef,nethical.digipaws,com.android.axion.axionfx,com.explusalpha.Snes9xPlus,org.ppsspp.ppsspp,org.ppsspp.ppssppgold</string>
 
     <!-- Dynamic Island defaults (disabled until user enables or auto-cutout applies) -->
     <integer name="def_status_bar_dynamic_island">0</integer>
