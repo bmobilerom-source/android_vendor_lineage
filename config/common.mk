@@ -18,6 +18,9 @@ $(call inherit-product, vendor/lineage/SystemDefaults/optimisation.mk)
 # MicroG services for Google Play Services alternative
 $(call inherit-product, vendor/microg/microg.mk)
 $(call inherit-product,  vendor/ArouraStore/config.mk)
+# Android Auto stub only (no Maps/Search/TTS). Privileged so a user APK
+# can update it. See vendor/android-auto/NOTICE.
+$(call inherit-product, vendor/android-auto/android-auto.mk)
 
 # Branding Studio overlays — BEFORE vendor/bmobile.
 # Soong auto-RRO reverses PRODUCT_PACKAGE_OVERLAYS for aapt2: earlier entries win
