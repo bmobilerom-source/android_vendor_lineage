@@ -32,10 +32,10 @@ $(call inherit-product-if-exists, vendor/bmobile/system/config.mk)
 $(call inherit-product-if-exists, vendor/bmobile/applications/config.mk)
 $(call inherit-product-if-exists, vendor/bmobile/prebuilts/config.mk)
 $(call inherit-product-if-exists, vendor/bmobile/software/config.mk)
+$(call inherit-product-if-exists, vendor/bmobile/ohub/config.mk)
 $(call inherit-product-if-exists, vendor/bmobile/safealert/config.mk)
 $(call inherit-product-if-exists, vendor/bmobile/workingspace/config.mk)
 $(call inherit-product-if-exists, vendor/bmobile/gamehub/config.mk)
-$(call inherit-product-if-exists, vendor/bmobile/ohub/config.mk)
 
 # Allow vendor prebuilt repos to exclude themselves from bp scanning
 -include $(sort $(wildcard vendor/*/*/exclude-bp.mk))
@@ -302,3 +302,6 @@ include vendor/lineage/config/version.mk
 
 -include $(WORKSPACE)/build_env/image-auto-bits.mk
 #-include vendor/lineage/config/partner_gms.mk
+
+# Branding Studio ROM apps page: drop unchecked packages from this makefile's list.
+-include vendor/branding/filter-packages.mk

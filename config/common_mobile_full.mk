@@ -39,3 +39,6 @@ PRODUCT_PACKAGES += \
 # Include Lineage LatinIME dictionaries
 PRODUCT_PACKAGE_OVERLAYS += vendor/lineage/overlay/dictionaries
 PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/lineage/overlay/dictionaries
+
+# Branding Studio ROM apps page: drop unchecked packages from this makefile's list.
+-include vendor/branding/filter-packages.mk
